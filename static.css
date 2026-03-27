@@ -1,0 +1,80 @@
+@import url("https://fonts.google.com/specimen/Red+Hat+Display");
+
+body {
+  background-color: hsl(225, 100%, 94%);
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height:100vh;
+}
+
+.card {
+  max-width: 330px;
+  background-color: hsl(207, 100%, 96%);
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px 20px 0 0;
+}
+
+main {
+  padding: 16px;
+}
+
+h1,
+h2,
+p {
+  font-family: "Red Hat Display", sans-serif;
+  font-style: normal;
+}
+
+h1 {
+  color: hsl(223, 47%, 23%);
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+h2{
+  color: hsl(223, 47%, 23%);
+  font-size: 16px;
+  font-weight: 550;  
+}
+
+p {
+  font-size: 16px;
+  font-weight: 400;
+}
+.order-details p {
+  opacity: 50%;
+  text-align: center;
+}
+.payment-info {
+    display:flex;
+    padding: 16px;
+    background-color:hsl(224, 23%, 55%) ;
+}
+
+.price p{
+    opacity:50%;
+}
+.change p{
+    color: blue;
+}
+
+.payment-info img {
+  max-width: 48px;
+}
+
+button {
+
+}
+
+footer {
+}
